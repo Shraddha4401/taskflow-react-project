@@ -1,0 +1,212 @@
+{
+  "users": [
+    {
+      "id": "USR001",
+      "name": "Shraddha Barge",
+      "email": "demo@taskflow.com",
+      "password": "demo123",
+      "role": "ADMIN",
+      "avatar": "SB"
+    },
+    {
+      "id": "USR002",
+      "name": "Rahul Patil",
+      "email": "rahul@taskflow.com",
+      "password": "demo123",
+      "role": "MEMBER",
+      "avatar": "RP"
+    },
+    {
+      "id": "USR003",
+      "name": "Priya Shah",
+      "email": "priya@taskflow.com",
+      "password": "demo123",
+      "role": "MEMBER",
+      "avatar": "PS"
+    },
+    {
+      "id": "USR004",
+      "name": "Amit Kulkarni",
+      "email": "amit@taskflow.com",
+      "password": "demo123",
+      "role": "MEMBER",
+      "avatar": "AK"
+    }
+  ],
+  "projects": [
+    {
+      "id": "PRJ001",
+      "name": "Website Redesign",
+      "description": "Redesign the company marketing website with a modern responsive experience.",
+      "status": "ACTIVE",
+      "priority": "HIGH",
+      "startDate": "2026-08-01",
+      "dueDate": "2026-09-15",
+      "ownerId": "USR001",
+      "memberIds": [
+        "USR001",
+        "USR002",
+        "USR003"
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "PRJ002",
+      "name": "Mobile App MVP",
+      "description": "Build the first release of the customer mobile application.",
+      "status": "ACTIVE",
+      "priority": "HIGH",
+      "startDate": "2026-07-15",
+      "dueDate": "2026-10-01",
+      "ownerId": "USR001",
+      "memberIds": [
+        "USR001",
+        "USR002",
+        "USR004"
+      ],
+      "color": "purple"
+    },
+    {
+      "id": "PRJ003",
+      "name": "Analytics Dashboard",
+      "description": "Create an internal analytics dashboard for business metrics.",
+      "status": "COMPLETED",
+      "priority": "MEDIUM",
+      "startDate": "2026-06-01",
+      "dueDate": "2026-08-20",
+      "ownerId": "USR003",
+      "memberIds": [
+        "USR003",
+        "USR004"
+      ],
+      "color": "green"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "TSK001",
+      "projectId": "PRJ001",
+      "title": "Create responsive header",
+      "description": "Implement desktop and mobile navigation.",
+      "status": "DONE",
+      "priority": "HIGH",
+      "assigneeId": "USR002",
+      "dueDate": "2026-08-28",
+      "labels": [
+        "UI",
+        "Frontend"
+      ]
+    },
+    {
+      "id": "TSK002",
+      "projectId": "PRJ001",
+      "title": "Build landing page",
+      "description": "Develop the hero section and feature blocks.",
+      "status": "DONE",
+      "priority": "HIGH",
+      "assigneeId": "USR001",
+      "dueDate": "2026-09-02",
+      "labels": [
+        "UI",
+        "React"
+      ]
+    },
+    {
+      "id": "TSK003",
+      "projectId": "PRJ001",
+      "title": "Add contact form",
+      "description": "Create and validate the contact form.",
+      "status": "TODO",
+      "priority": "MEDIUM",
+      "assigneeId": "USR003",
+      "dueDate": "2026-09-05",
+      "labels": [
+        "Forms"
+      ]
+    },
+    {
+      "id": "TSK004",
+      "projectId": "PRJ002",
+      "title": "Set up navigation",
+      "description": "Create application navigation and route structure.",
+      "status": "DONE",
+      "priority": "HIGH",
+      "assigneeId": "USR002",
+      "dueDate": "2026-08-22",
+      "labels": [
+        "React",
+        "Routing"
+      ]
+    },
+    {
+      "id": "TSK005",
+      "projectId": "PRJ002",
+      "title": "Implement login screen",
+      "description": "Build login form with validation and API integration.",
+      "status": "REVIEW",
+      "priority": "HIGH",
+      "assigneeId": "USR004",
+      "dueDate": "2026-09-01",
+      "labels": [
+        "Auth",
+        "API"
+      ]
+    },
+    {
+      "id": "TSK006",
+      "projectId": "PRJ002",
+      "title": "Integrate notifications",
+      "description": "Connect notification API and display unread count.",
+      "status": "TODO",
+      "priority": "LOW",
+      "assigneeId": "USR001",
+      "dueDate": "2026-09-12",
+      "labels": [
+        "API"
+      ]
+    },
+    {
+      "id": "TSK007",
+      "projectId": "PRJ003",
+      "title": "Create KPI cards",
+      "description": "Display key business metrics.",
+      "status": "DONE",
+      "priority": "MEDIUM",
+      "assigneeId": "USR003",
+      "dueDate": "2026-08-10",
+      "labels": [
+        "Dashboard"
+      ]
+    },
+    {
+      "id": "TSK008",
+      "projectId": "PRJ003",
+      "title": "Build revenue chart",
+      "description": "Create monthly revenue visualization.",
+      "status": "DONE",
+      "priority": "MEDIUM",
+      "assigneeId": "USR004",
+      "dueDate": "2026-08-15",
+      "labels": [
+        "Charts"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "id": "COM001",
+      "taskId": "TSK002",
+      "userId": "USR002",
+      "text": "Header is ready. I will review the landing page today.",
+      "createdAt": "2026-08-27T09:30:00Z"
+    },
+    {
+      "id": "COM002",
+      "taskId": "TSK005",
+      "userId": "USR001",
+      "text": "Please add validation for invalid credentials.",
+      "createdAt": "2026-08-28T11:00:00Z"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
